@@ -1,0 +1,5 @@
+class|Blueprint from which objects are created.
+public|Access modifier indicating the member is accessible everywhere.
+static|Belongs to the class rather than instances of the class.
+void|Specifies that a method does not have a return value.
+int|Primitive data type for 32-bit signed integers.
